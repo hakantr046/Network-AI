@@ -1,0 +1,13 @@
+streamlit
+pandas
+langchain-community
+langchain-text-splitters
+chromadb
+sentence-transformers
+openai
+plotly
+fpdf
+fastapi
+uvicorn
+pyvis
+networkx

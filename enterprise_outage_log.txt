@@ -1,0 +1,10 @@
+2026-03-28 08:00:12 INFO System startup initialized
+2026-03-28 08:35:44 %SEC-6-IPACCESSLOGP: list EXTERN_BLOCK denied tcp 185.112.45.20(34311) -> 10.0.0.10(22), 1 packet
+2026-03-28 08:36:12 %SEC-6-IPACCESSLOGP: list EXTERN_BLOCK denied tcp 185.112.45.20(41299) -> 10.0.0.10(22), 1 packet
+2026-03-28 08:38:05 %OSPF-5-ADJCHG: Process 1, Nbr 192.168.254.2 on GigabitEthernet0/1 from FULL to DOWN, Neighbor Down: Dead timer expired
+2026-03-28 08:38:07 %LINK-3-UPDOWN: Interface GigabitEthernet0/1, changed state to down
+2026-03-28 08:38:08 %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to down
+2026-03-28 08:42:15 %BGP-5-ADJCHANGE: neighbor 10.255.0.5 Down BGP Notification sent
+2026-03-28 08:45:00 %SYS-2-MALLOCFAIL: Memory allocation of 65536 bytes failed from 0x801ABCDE, alignment 0
+2026-03-28 08:45:10 %SYS-2-MALLOCFAIL: Memory allocation of 32768 bytes failed from 0x801ABCDE, alignment 0
+2026-03-28 08:50:33 ERROR Authentication failed for user 'root' from 185.112.45.20
